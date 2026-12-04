@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="awaisssk_github_banner.jpg" width="100%" alt="Awais Developer Banner">
+</p>
+
 # 👋 Hey, I'm Awais!
 
 ### 💻 Aspiring Developer | Tech Enthusiast
